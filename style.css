@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif; 
+}
+.container{
+    width: 1166px;
+    margin: 0 auto;    
+}
+.aa{
+      background: #EEEDDE;
+} 
+
+/* nav design start */
+header nav .wrapper ul li{
+    list-style: none;
+    font-weight: 300;
+    font-size: 16px;
+    position: relative;
+    transition: all 0.3s linear;
+}
+header nav .wrapper ul{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+
+
+}
+header nav .wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 50px;
+}
+header nav .wrapper ul li:hover{
+    font-weight: 600;
+    cursor: pointer;
+}
+header nav .wrapper ul li::after{
+    content: "";
+    width: 0px;
+    height: 3px;
+    background: #F6762E;
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 20px;
+}
+
+header nav .wrapper ul li:hover::after{
+    width: 20px;
+}
+
+/* nav design end */
+
+/* start Hero section */
+section div h1{
+    font-weight: 600;
+    font-size: 56px;
+    line-height: 150%;
+    padding-top: 165px;
+}
+section div p{
+    font-weight: 100px;
+    font-size: 16px;
+    line-height: 30px;
+    padding-top: 24px;
+}
+section div .hero-text{
+    width: 777px;
+    height: 378px;
+
+}
+
+section div div button{
+    border-radius: 15px;
+    background: #FFFFFF;
+    font-size: 16px;
+    font-weight: 100px;
+    padding: 16px 32px;
+    margin-top: 55px;
+    margin-left: 15px;
+}
+section div .hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 195px;
+}
+section div img{
+    width: 373px;
+    height: 522px;
+    margin-top: 96px ;
+}
+.container1{
+    width: 1166px;
+    margin: 0 auto;
+    background: #FFFFFF;
+}
+section h1{
+    font-weight: 600;
+    font-size: 36px;
+    font-style: semi-bold;
+    line-height: 150%;
+    padding-top: 100px;
+}
+section div .box{
+    border: 1px solid #EEEDDE;
+    border-radius: 10px;
+    width: 300px;
+    height: 300px;
+    margin-top: 62px;
+}
+section div .title{
+    color: #203239;
+    font-weight: 500;
+    font-size: 16px;
+    padding-top: 20px;
+    padding-left: 33px;
+    font-style: medium;
+
+}
+section div .box p{
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 30px;
+    color: #2032398C;
+    padding-left: 33px;
+    padding-top: 8px;
+    font-style: light;
+    letter-spacing: 0%;
+}
+section div .box button{
+    padding-top: 2px;
+    padding-left: 33px;
+    font-style: medium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    border: none;
+}
+/* hover baki */
+div.containerflex{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 100px;
+}
+section div .box:hover{
+    box-shadow: 0px 4px 2px 0px rgba(115,110,110,0.75);
+-webkit-box-shadow: 0px 4px 2px 0px rgba(115,110,110,0.75);
+-moz-box-shadow: 0px 4px 2px 0px rgba(115,110,110,0.75);box-shadow: 0px 4px 20px rgba(63, 62, 62, 0.1);
+    cursor: pointer;
+    /* transform: translateY(-10px);
+    transition: all 0.3s ease-in-out; */
+
+}
+section div .box::after{
+   content: "";
+    width: 8px;
+    height: 30px;
+    background: #F6762E;
+    position: absolute; 
+    left: 0;
+    top: 17px;
+    border-radius: 6px;
+}
+section div .c1::before{
+    content: "01";
+    color: #F6762E;
+    position: absolute; 
+    right: 19px;
+    top: 17px;
+}
+section div .c2::before{
+    content: "02";
+    color: #F6762E;
+    position: absolute; 
+    right: 19px;
+    top: 17px;
+}
+section div .c3::before{
+    content: "03";
+    color: #F6762E;
+    position: absolute; 
+    right: 19px;
+    top: 17px;
+}
+/* end  section */
+section div div #residen-favorit{
+    padding-top: 100px;
+    font-weight: 600;
+    font-size: 36px;
+}
+section div div .outlook{
+    width: 330.91px;
+    height: 455px;
+}
+
+section div div .innerlook{
+    width: 358px;
+    height: 490px;
+    position: absolute;
+    top: 60px;
+    left: 167px;
+}
+
+section div div{
+    position: relative;
+}
+section div div h1#h1{
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 150%; 
+}
+section div div p#p1{
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 30px;
+    color: #203239;
+    font-style: light;
+    line-height: 30px;
+    margin-top: 24px;
+}
+
+
+/* section div div button.bt1{
+    color: #203239;
+    border: 1px solid #203239;
+    padding-top: 13px;
+    border-radius: 10px;
+    margin-top: 44px;} */
+
+section div div button.bt1:hover{
+    background: #FFFFFF;
+    color: #203239;
+    border: 1px solid #203239;
+    padding-top: 13px;
+    border-radius: 10px;
+    margin-top: 44px;
+    height: hug(50px);
+    width: hug(234px);
+}
+
+
+
+section div div button.bt1{
+    color: #FFFFFF;
+    border: 1px solid #203239;
+    background: #203239;
+    padding-top: 13px;
+    border-radius: 10px;
+    margin-top: 44px;
+    height: hug(50px);
+    width: hug(251px);
+}
+section div .bflex{
+    display: flex;
+    gap: 48px;
+    align-items: center;
+    margin-top: 48px;
+}
+
+section div .residen-flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    align-items: center;
+    padding-bottom: 256px;
+}
+.section #residen::after{
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    content:"Pilihan konsumen";
+    color: #F6762E;
+    position: absolute;
+    top: 68px;
+    left: 100;
+}
+.section{
+    position: relative;
+}
+section div #residen-berbagai-kota{
+    font-size: 36px;
+    font-weight: 600;
+    font-style: semi-bold;
+    padding-top: 100px;
+    margin-bottom: 64px;
+}
+section div div div .img567{
+    width: 373px;
+    height: 454px;
+    /* border-radius: 10px; */
+}
+section div div div h4{
+    font-weight: 500;
+    font-size: 24px;
+    margin-top: 16px;
+}
+section div div div p{
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 30px;
+    color: #203239;
+    font-style: light;
+    line-height: 30px;
+    margin-top: 8px;
+}
+section div .last-flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 100px;
+}
+
+
+
+
+
+
+section div .img567:hover{
+    /* box-shadow: 0px 4px 20px rgba(63, 62, 62, 0.1);
+    cursor: pointer;
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out; */
+    border-radius: 10px;
+}
+#residen .last-h::after{
+    content: "Pilihan Auditor";
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    color: #F6762E;
+    position: absolute;
+    top: 68px;
+    left: 0;
+}
+#residen{
+    position: relative;
+}
+section div .last-h{
+    position: relative;
+}
+footer div div .footer-flex .call{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+footer div #h-last{
+    color: #203239;
+    width: 265px;
+    height: 54px;
+    padding-top: 48px;
+    
+}
+footer div .footer-flex{
+    margin-top: 74px;
+    border: 1px solid white;
+    border-radius: 10px;
+    background: #FFFFFF;
+    width: 274px;
+    height: 167px;
+    align-items: center;
+
+}
+
+footer div div div div .l-call{
+    width: 33px;
+    font-size: medium;
+    font-weight: 16px;
+    color: #203239;
+
+}
+footer div div div div .l-nb{
+    width: 135px;
+    height: 24px;
+    font-weight: 16px;
+    color: #203239;
+   
+}
+footer div div div .l-button{
+    width: 108px;
+    height: 44px;
+    background: #203239;
+    color: #FFFFFF;
+    border-radius: 5px;
+    margin-top: 27px;
+    margin-left: 83px;
+}
+footer div .footer-flex #icon{
+    width: 34px;
+    height: 33px;
+    padding-top: 30px;
+    padding-left: 41px;
+}
+footer div div div.ff{
+    padding-top: 25px;
+    padding-left: 50px;
+}
+footer div .aq{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+footer div #h-award{
+    color: #203239;
+    width: 253px;
+    height: 54px;
+    margin-top: 88px;
+}  
+footer div #img-award{
+    width: 156px;
+    height: 104px;
+    margin-top: 69px;
+}
+footer .jr{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    margin-top: 88px;
+    margin-bottom: 48px;
+}
+
+footer div div ul li{
+    list-style: none;
+    font-weight: 300;
+    font-size: 16px;
+    color: #f5f7f8;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+
+}
+footer div div ul li:hover{
+    font-weight: 600;
+    color: #F6762E;
+}
+footer div div ul{
+    display: flex;
+    gap: 64px;
+}
+footer div .footer-end{
+    border-top: 1px solid #203239;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 31px;
+}
+footer .ab{
+    height: 104px;
+    background: #203239;
+    color: #EEEDDE;
+    
+}
+footer div .footer-end div img{
+    width: 48px;
+    height: 28px;
+}
